@@ -39,4 +39,4 @@
 <a id="misc"><a/>
 ## Miscellaneous
 
-**Work on project is still in project, stay up to date!**
+**Work on project is still in process, stay up to date!**
