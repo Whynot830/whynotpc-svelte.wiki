@@ -1,4 +1,4 @@
-## Welcome to the WhynotPC Wiki!
+## Welcome to the WhynotPC Wiki!(#afasf)
 1. [What is WhynotPC?](#welcome)
 2. What technologies does WhynotPC use?
 3. About development team
