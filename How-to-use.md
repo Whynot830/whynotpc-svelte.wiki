@@ -1,3 +1,4 @@
+## Welcome page
 ![image](https://github.com/Whynot830/whynotpc-svelte/assets/89905476/4d287af8-b942-49bb-8338-02f6a84d6050)
 ![image](https://github.com/Whynot830/whynotpc-svelte/assets/89905476/818795f1-17c6-40ae-a07f-ee1914972c6d)
 ![image](https://github.com/Whynot830/whynotpc-svelte/assets/89905476/939a7db6-4363-4c24-b226-5ebb7a0efa64)
