@@ -31,7 +31,7 @@
 
 <a id="about"><a/>
 ## About development team
-* **Latyshev I.L.** &mdash; Project manager, technical write
+* **Latyshev I.L.** &mdash; Project manager, technical writer
 * **Semeykin S.V.** &mdash; Backend developer, tester
 * **Nurulla A.** &mdash; Frontend developer, tester
 * **Belosludtsev E.D.** &mdash; Analyst
