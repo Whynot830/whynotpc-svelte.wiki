@@ -1,9 +1,21 @@
 ## Welcome to the WhynotPC Wiki![asf]
-1. [What is WhynotPC?](#welcome)
-2. What technologies does WhynotPC use?
-3. About development team
-4. Miscellaneous
+1. [What is WhynotPC?](#what)
+2. [What technologies are used?](#tech)
+3. [About development team](#about)
+4. [Miscellaneous](#misc)
 
+<a id="what"><a/>
+## What is WhynotPC?
+WhynotPC - E-commerce web application, developed as a group project. Main features of WhynotPC:
+* 
+<a id="tech"><a/>
+## What technologies are used?
+
+<a id="about"><a/>
+## About development team
+
+<a id="misc"><a/>
+## Miscellaneous
 ![image](https://github.com/Whynot830/whynotpc-svelte/assets/89905476/4d287af8-b942-49bb-8338-02f6a84d6050)
 ![image](https://github.com/Whynot830/whynotpc-svelte/assets/89905476/818795f1-17c6-40ae-a07f-ee1914972c6d)
 ![image](https://github.com/Whynot830/whynotpc-svelte/assets/89905476/939a7db6-4363-4c24-b226-5ebb7a0efa64)
