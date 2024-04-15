@@ -6,7 +6,7 @@
 
 <a id="what"><a/>
 ## What is WhynotPC?
-**WhynotPC** &mdash; e-commerce web application, developed as a group project. Main features of **WhynotPC**:
+**WhynotPC** &mdash; e-commerce web application, where can you buy pc components quickly and easily developed as a group project. Main features of **WhynotPC**:
  * JWT based authentication and authorization
  * Catalog with sorting and filtering functionality
  * Cart with single removal of order item and complete clearing
@@ -30,8 +30,10 @@
 * **Latyshev I.L.** &mdash; Project manager, technical write
 * **Semeykin S.V.** &mdash; Backend developer, tester
 * **Nurulla A.** &mdash; Frontend developer, tester
-* **Belosludtsev E.D.** &mdash; - Analyst
+* **Belosludtsev E.D.** &mdash; Analyst
+
 <a id="misc"><a/>
 ## Miscellaneous
+
 **Work on project is still in project, stay up to date!**
 
