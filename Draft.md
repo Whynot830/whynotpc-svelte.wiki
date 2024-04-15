@@ -1,5 +1,5 @@
 ## Welcome to the WhynotPC Wiki!
-1. [What is WhynotPC?](#welcome-to-the-WhynotPC-Wiki)
+1. [What is WhynotPC?](#welcome)
 2. What technologies does WhynotPC use?
 3. About development team
 4. Miscellaneous
