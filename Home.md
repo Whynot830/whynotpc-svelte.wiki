@@ -1,8 +1,12 @@
-## Welcome to the WhynotPC Wiki![asf]
+# Welcome to the WhynotPC Wiki!
+
+## Contents 
 1. [**What is WhynotPC?**](#what)
 2. [**What technologies are used?**](#tech)
 3. [**About development team**](#about)
 4. [**Miscellaneous**](#misc)
+
+***
 
 <a id="what"><a/>
 ## What is WhynotPC?
