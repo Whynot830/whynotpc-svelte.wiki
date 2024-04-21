@@ -1,4 +1,4 @@
-# Contents
+## Contents
 * [**Welcome page**](#welcome)
 * [**Catalog**](#catalog)
 * [**Authentication**](#auth)
